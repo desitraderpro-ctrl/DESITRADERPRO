@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desitraderpro-ea"
+version = "0.1.0"
+description = "DESITRADERPRO EA local Windows MT5 control and research application"
+requires-python = ">=3.11"
+dependencies = ["fastapi", "uvicorn", "websockets", "pydantic", "psutil", "numpy==2.5.4", "pandas==3.1.1", "pyarrow==26.0.1", "tzdata==2026.2"]
+
+[project.optional-dependencies]
+windows = ["MetaTrader5", "PySide6", "windows-capture==2.0.1"]
+dev = ["pytest", "httpx", "ruff", "mypy"]
+department-c-models = ["lightgbm==4.6.0", "scipy==1.16.3"]
+
+[project.scripts]
+desitraderpro = "desitraderpro.desktop:main"
+desitraderpro-server = "desitraderpro.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["desitraderpro*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+check_untyped_defs = true
+

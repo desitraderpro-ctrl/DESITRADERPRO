@@ -1,0 +1,32 @@
+{
+  "symbols": [
+    "EURUSD"
+  ],
+  "strategies": [
+    {
+      "strategy": "TREND",
+      "sizing": "FIXED",
+      "lot": 0.01,
+      "equity_lots_per_1000": 0.001,
+      "max_layers": 2,
+      "max_lots": 0.03,
+      "risk_percent": 0.25,
+      "min_distance_atr": 0.5,
+      "max_distance_atr": 3,
+      "stop_atr": 2,
+      "target_cash": 5,
+      "max_loss_cash": 10,
+      "trailing_activation": 3,
+      "trailing_distance": 1,
+      "break_even_activation": 2,
+      "max_duration_seconds": 14400,
+      "reversal_exit": true,
+      "volatility_exit": true,
+      "max_spread_points": 30
+    }
+  ],
+  "max_open_baskets": 2,
+  "max_correlated_risk_percent": 0.5,
+  "correlation_groups": [],
+  "emergency_policy": "CANCEL_PENDING"
+}

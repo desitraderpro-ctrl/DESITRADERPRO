@@ -1,0 +1,407 @@
+{
+  "product": "DESITRADERPRO EA",
+  "version": "0.1.0",
+  "repair_revision": "official-MT5-live-data-2026-11-13",
+  "built_at_utc": "2026-11-13T14:45:48.603579+00:00",
+  "validation": {
+    "python_tests_passed": 115,
+    "browser_tests_passed": 6,
+    "lint_passed": true,
+    "typecheck_passed": true,
+    "frontend_build_passed": true,
+    "packaged_self_check": true
+  },
+  "official_mt5_broker_trial": {
+    "read_only": true,
+    "execution_enabled": false,
+    "official_live_verified": true,
+    "elapsed_seconds": 25,
+    "account_detected": true,
+    "account": {
+      "broker": "XM Global Limited",
+      "login": null,
+      "server": "XMGlobal-MT5 5",
+      "currency": "USD",
+      "mode": "DEMO"
+    },
+    "symbol_mapping": {
+      "XAUUSD": {
+        "symbol": "GOLD",
+        "alternatives": [
+          "GOLD",
+          "GOLD24-7"
+        ],
+        "available": true
+      },
+      "EURUSD": {
+        "symbol": "EURUSD",
+        "alternatives": [
+          "EURUSD"
+        ],
+        "available": true
+      },
+      "GBPUSD": {
+        "symbol": "GBPUSD",
+        "alternatives": [
+          "GBPUSD"
+        ],
+        "available": true
+      },
+      "BTCUSD": {
+        "symbol": "BTCUSD",
+        "alternatives": [
+          "BTCUSD"
+        ],
+        "available": true
+      }
+    },
+    "ticks": {
+      "GOLD": {
+        "count": 52,
+        "sources": [
+          "MT5_POLL_SNAPSHOT",
+          "MT5_PYTHON_COPY_TICKS"
+        ],
+        "first_time_msc": 1794580306839,
+        "last_time_msc": 1794580313540
+      },
+      "EURUSD": {
+        "count": 24,
+        "sources": [
+          "MT5_POLL_SNAPSHOT",
+          "MT5_PYTHON_COPY_TICKS"
+        ],
+        "first_time_msc": 1794580307673,
+        "last_time_msc": 1794580313486
+      },
+      "GBPUSD": {
+        "count": 26,
+        "sources": [
+          "MT5_POLL_SNAPSHOT",
+          "MT5_PYTHON_COPY_TICKS"
+        ],
+        "first_time_msc": 1794580306242,
+        "last_time_msc": 1794580313490
+      },
+      "BTCUSD": {
+        "count": 29,
+        "sources": [
+          "MT5_POLL_SNAPSHOT",
+          "MT5_PYTHON_COPY_TICKS"
+        ],
+        "first_time_msc": 1794580306528,
+        "last_time_msc": 1794580313468
+      }
+    },
+    "candle_sets": {
+      "GOLD:M1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GOLD:M5": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GOLD:M15": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GOLD:M30": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GOLD:H1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GOLD:H4": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GOLD:D1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "EURUSD:M1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "EURUSD:M5": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "EURUSD:M15": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "EURUSD:M30": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "EURUSD:H1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "EURUSD:H4": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "EURUSD:D1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GBPUSD:M1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GBPUSD:M5": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GBPUSD:M15": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GBPUSD:M30": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GBPUSD:H1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GBPUSD:H4": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "GBPUSD:D1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "BTCUSD:M1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "BTCUSD:M5": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "BTCUSD:M15": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "BTCUSD:M30": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "BTCUSD:H1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "BTCUSD:H4": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      },
+      "BTCUSD:D1": {
+        "count": 300,
+        "utc": true,
+        "forming_candle": true,
+        "tick_volume_present": true,
+        "real_volume_available": false
+      }
+    },
+    "errors": [],
+    "database_integrity": "ok"
+  },
+  "live_execution_enabled": false,
+  "exe_sha256": "eeea80d5811a80d50abebf809c61876bb8e125ff9d9f52daf5cbcd8f29bece76",
+  "native_agent_sha256": "90dfc9e9d3b212731398e75b227a6e1bb6233cdc105e82894d05dedeb6ad4276",
+  "source_files": {
+    ".env.example": "b50eb0dcb05a3ad9054eec45b407c348de7cc77edc110a1a21ed3e60bdc1845f",
+    ".gitignore": "204a0a91710b4fbb4baea77ef4428c53f5571430c9fb1f1e2b1c2040ba25eb02",
+    "DESITRADERPRO-EA.spec": "59b831fb0f555a3b66bc149d24ff786f6c530507283c49c67ab015f0fb8f7747",
+    "launch_desktop.py": "254c3f48190de97007e5a896aeaaaec08437ae3a72ff6fcbf46204782bfe3f21",
+    "preview-android.png": "917ed0ba73c0b0c512a99a32988a5472d66d79311a226e7805bffef3fe9f9f56",
+    "preview-desktop.png": "5b6d7dc3bf99ac440a64e88a29d5d208d6ac5097ea41adaa24766a8ddb1e4f02",
+    "pyproject.toml": "a8c3034be479be198b35844d3b5172a26f7ed89b0f1d44dee54ad7f6024dd0fb",
+    "README.md": "ee207480b8b788289ae761031794084e47e506027155356f378f767f7e9e3599",
+    "requirements-dev.lock": "271c6d0be006ef4c78b5fd3873b632ab318b41052ed33ecae23d438e69b54982",
+    "requirements-windows.lock": "4e72411485ef390cb793440875e8836c3177af2a7c111d1fd3e09d140b432802",
+    "requirements.txt": "3e80e3b94d74d5f2e6efdc3904016eaa4b172bf5c0352f83cfaa685e9207b610",
+    "Start-DESITRADERPRO.cmd": "a94bf96c71c6ccf1f9637ad488817a5980c13e596b3d43681c59b729610949fb",
+    "desitraderpro/app.py": "19c4662feab21591ad04d8cfc6972e25d97b94b5bbf0679ef5803e85946b21f5",
+    "desitraderpro/bridge.py": "1115437b2f3bc994a2a3489c20144b12d70c0e717e73a11b1a82061cc3184624",
+    "desitraderpro/db.py": "f67724f92d6075242fa83e679d906c36d8c7221b3a33acad353385b973ff0502",
+    "desitraderpro/desktop.py": "c3b397dca99bf42d2133ec498f4c53b7aeff17143ceac0621f5f588c19a5fac9",
+    "desitraderpro/diagnostics.py": "b4ddb21ef66ee2406036fd0a79432e87abcf1f8fecc0682547f39f7afd62ce8d",
+    "desitraderpro/execution.py": "c2136aea3dd7d5801f4915b9a31f1f925d443f794154d0016a145f74c38dafba",
+    "desitraderpro/market.py": "5a72ed14a7515dde8fe37f170d5f4cab51ebcacb4c01b4526508b01318cadb68",
+    "desitraderpro/models.py": "e123e06bf248a1f46d4358bcf5b7248c3bbeef42de09d29703a443bad2754d95",
+    "desitraderpro/mt5_connector.py": "4a94f53e721a4fd9d770377d1f5b9413e059a89f6cbed5b5c0d495df6fb7dea9",
+    "desitraderpro/risk.py": "3a6b9096c352d33605fa88059fe5f2078531c75545fdd3a9fe057436189ac666",
+    "desitraderpro/security.py": "be0836ba81856788bd828e9381a165d805a287a01d175862eca09200494dae61",
+    "desitraderpro/strategy.py": "3ff0e1fd288acb17d6036d868b72d3ad6014b8311f1a0995f0bb7468e16c22f5",
+    "desitraderpro/worker.py": "df1e371a77c4d81519f7c8df7637d5e4d7443eed1b1bb43d199d84f8f3482faa",
+    "desitraderpro/__init__.py": "c478d69ef2a58d55ccfafae7ed9bb7f6c66bd4bcce982ce1273c4cb2fbcd5177",
+    "desitraderpro/__main__.py": "9e0d21c8b95bf670e50f27f3a81b4b5030e1bc93834aedbd4631fafbcef6b30c",
+    "docs/ARCHITECTURE.md": "488b24869180dd88ec4f65eb38b985fc3567f485cf2c10d4f80bdbbce40c3718",
+    "docs/BRIDGE-REPAIR.md": "43ead31a8ce546a0a4bc59fa22ec7b96b461d25af7f61a18e3d2854c0452fcff",
+    "docs/DEPLOYMENT.md": "34a5b97740c36531c8b7f3beb3b8369c3b122f6f33e6e8d4af0b14da622c8a53",
+    "docs/MT5-CONNECTION-REPORT.md": "7bd8fc673575e82275e679149787a8a4ceb97123d8066a71f69a8bc137bf5610",
+    "docs/MT5-INSTALLATION.md": "899e063abf49834746c85c6d04c1697f59d271a9e44b4e30dcb8285129d73c4a",
+    "docs/openapi.json": "f67b8538466cf2f5fe527f8db79e889cd7c3ef568000832e94aa4100ca7ae039",
+    "docs/PACKAGE_CHECK.json": "dcbf2b06e4ac2f4bf05e2d22d5a9b409a14e32ccb4b23b18afffaa772abaa1b9",
+    "docs/REQUIREMENTS.md": "5194b43e1461a6b822731f165b6d90836cf88f4763bb1dc2ee492eaf052b0ed5",
+    "docs/schema.sql": "0a2fbb0899f47d77226e94ae4247d62f8dc24b955d12cdd8337c63e3a9e929fc",
+    "docs/TEST_REPORT.md": "1dac145c04aa52aabe5c81a5f85d0c6000f5c8c4cf16ba4a3e3206f18b597c87",
+    "docs/THIRD_PARTY_NOTICES.md": "ad7d53f745e96983d869fe4131fadf40b7425c3dcbb68b54e0bf81deda36b7e1",
+    "docs/VIDEO_REFERENCE.md": "c574b875a7feefb5fd8c4dc6b4ee08c75010a289db8698d45748797e6de50298",
+    "docs/third-party-licenses/fastapi/LICENSE": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e",
+    "docs/third-party-licenses/lightweight-charts/LICENSE": "70c9d5382506dd184465425c08a99ad9bd6d9ac1313c252968ba0b585e5ef823",
+    "docs/third-party-licenses/lucide-react/LICENSE": "668dcc52803480e0a026b31140a4cae668772663cd764e5991d252eef03f98db",
+    "docs/third-party-licenses/MetaTrader5/LICENSE.txt": "76bb8db55f77cab31d293ed3c7059ed5623e9c54714f0857e0d92e0783571860",
+    "docs/third-party-licenses/numpy/COPYING": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0",
+    "docs/third-party-licenses/numpy/LICENSE": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7",
+    "docs/third-party-licenses/numpy/LICENSE.md": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a",
+    "docs/third-party-licenses/numpy/LICENSE.txt": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150",
+    "docs/third-party-licenses/psutil/LICENSE": "c7adc4d5d1337a548b967421f1fbe258b93033a0417708fd6f4e38f8ecbceb80",
+    "docs/third-party-licenses/pydantic/LICENSE": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3",
+    "docs/third-party-licenses/PySide6/LicenseRef-Qt-Commercial.txt": "4f54763ac0fe2abd8f7f8d8fe370a94a08ebf84786aa0b91045bd6628deb08a3",
+    "docs/third-party-licenses/PySide6_Essentials/LicenseRef-Qt-Commercial.txt": "4f54763ac0fe2abd8f7f8d8fe370a94a08ebf84786aa0b91045bd6628deb08a3",
+    "docs/third-party-licenses/PySide6_WebEngine/LicenseRef-Qt-Commercial.txt": "4f54763ac0fe2abd8f7f8d8fe370a94a08ebf84786aa0b91045bd6628deb08a3",
+    "docs/third-party-licenses/react/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "docs/third-party-licenses/react-dom/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "docs/third-party-licenses/shiboken6/LicenseRef-Qt-Commercial.txt": "4f54763ac0fe2abd8f7f8d8fe370a94a08ebf84786aa0b91045bd6628deb08a3",
+    "docs/third-party-licenses/starlette/LICENSE.md": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf",
+    "docs/third-party-licenses/uvicorn/LICENSE.md": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371",
+    "docs/third-party-licenses/websockets/LICENSE": "0f44514998aca209d3482d10204a8adf2aa4296ff157a36a5c0922f2280632d3",
+    "native/DESITRADERPROEA.ex5": "90dfc9e9d3b212731398e75b227a6e1bb6233cdc105e82894d05dedeb6ad4276",
+    "native/DESITRADERPROEA.mq5": "b4a6cb81fb9e3609074f3f862862169379795a38204f1aa2523ae95c2239276b",
+    "scripts/Build-Windows.ps1": "e81edb12dffbb3a2c4bf4d9f6a144378fe2eb7717892e93cf1e4cb196dc7b213",
+    "scripts/Install.ps1": "46cdb648b3f5e6ea54f5c0714bd1fd862ce561c8c4030bab34b15aea2f903e2f",
+    "scripts/Start-Companion.ps1": "5e16d9205f8dc0c267dfa0ae22f5871189cb48656ae733610dcd1dae711a3c39",
+    "tests/test_api_security.py": "e3f924c5ae8dd9714d04c83559c90e4bd342401e1584524316c6cff024e082a1",
+    "tests/test_bridge.py": "9c4dd46e5fa58a89d2e8d6dfd3b906bd40a9c0d6cf53b20792d3afb627b2555c",
+    "tests/test_connection_repair.py": "afd2696afa230fed60d0a9fbf338fbe24e89e6b0e0a8de203a2224b74605d667",
+    "tests/test_credential_update.py": "1ecf28b3fadf7dce7575604d537f6aee019decb40ad4ffce1ebc4aaa92585061",
+    "tests/test_execution.py": "236fb8f1188172e864a9fed74f8ee00f1342da5794b891bea3c96bfaa23e96ff",
+    "tests/test_feature_audit.py": "c502583985564c16b6a59ad2ec60f0a7425ad9dc8407e1696d222f22300c05d2",
+    "tests/test_market_strategy.py": "7eb9b6c39cb81485806576cd1b354cf0d90b0fd843fb6768dcdfb72fec32f365",
+    "tests/test_mt5_api.py": "07bc4d14b7f2ac4a89e8e84825f44ba731198775421e4997c889c9e3e18ecd5f",
+    "tests/test_mt5_connector.py": "f5b2c199f2d33a233177b3bac85e676868a0ea8a37fbb04433c607c16442889e",
+    "tests/test_risk.py": "160daeaf64637578763a3c77e1c98085cfd152085579d66f114b45b1fe31b2c5",
+    "tests/test_sandbox_bridge.py": "af60b5f871fde2820c126bbd061cb6ad61342f428aeb9cb37b354d2bc07ceb66",
+    "tests/test_worker.py": "ff0541edb5f3f6530424acef776afb9e74aca0076b72499ec90d3119d20c12a1",
+    "web/index.html": "247691455b18871e10b3ee9215f8a5443c5cc97a53e5b2b8c00cf1bfff450e58",
+    "web/package-lock.json": "7d418a17a160bcdd5bcc588a0b121585ee03871277b3ccc3815aefec263e3234",
+    "web/package.json": "e921c38c94eab1e91b765d8de33bfad489f7e24e4aa07d9538fd4a187955fa52",
+    "web/playwright.config.ts": "c999755640d23fefbdc4a2b5f7d3e9f602995cd9499678a599062c7a469559d1",
+    "web/tsconfig.json": "75bfc7b60c786aca38e2f965ecb2755501720b3bf044f4bc391ae152dbf36300",
+    "web/vite.config.ts": "84570a3271f6dac93ef3e7442d76a1de7710ffe6d9f3e2d61be0c79c227e2dc9",
+    "web/dist/index.html": "f777d38e276f265aaabf231772d1cc054d6e125fd63bc14d4dec7cc2db6c9d6f",
+    "web/dist/manifest.webmanifest": "3c837ee91f75d75f637737fa28f258774dbd48301a839670632654ada7983648",
+    "web/dist/offline.html": "cacf53ed21e098d15ecf097ae6b9ded73586dfcb55dbb79d386571834e022b89",
+    "web/dist/sw.js": "884932e99b30475a92b8269683bb85c2ae1a7520a724cd9fd191d4797e44e2f2",
+    "web/dist/assets/index-3FskDScj.js": "f82698b5f84f652e27e9b23771e6b92bf2e95d01f3f6ca4bf8325d6a31b87332",
+    "web/dist/assets/index-67DekwVj.css": "5dbc06ad8b70d969a65c3947615c716cbcbbefa56e971f800b5c44e72f01e78c",
+    "web/dist/brand/app.ico": "aedb6c4dbad52d0a7f2f96ce594b02e9b8d42f050d01a13ec71c3d6636563a1e",
+    "web/dist/brand/icon-192.png": "b8fb854adeb6a349c6b794c18fbfdffba4d475102a88a9dc5171c1c67c94676d",
+    "web/dist/brand/icon-512.png": "dc8c7741beabadc188998ca9e76315ad41bcf67122b4dffb6f9d9c6e0f583ad9",
+    "web/dist/brand/logo-original.jpg": "0d4a0e5ddba651bd78c839bd1af660bd3a0dd586e9496fec5ef1e8642851c9de",
+    "web/dist/brand/logo.webp": "09301c5445b8a1016d2c57c9ab05e5feccaa2529d1262c8db3691161cb7a0987",
+    "web/public/manifest.webmanifest": "3c837ee91f75d75f637737fa28f258774dbd48301a839670632654ada7983648",
+    "web/public/offline.html": "cacf53ed21e098d15ecf097ae6b9ded73586dfcb55dbb79d386571834e022b89",
+    "web/public/sw.js": "884932e99b30475a92b8269683bb85c2ae1a7520a724cd9fd191d4797e44e2f2",
+    "web/public/brand/app.ico": "aedb6c4dbad52d0a7f2f96ce594b02e9b8d42f050d01a13ec71c3d6636563a1e",
+    "web/public/brand/icon-192.png": "b8fb854adeb6a349c6b794c18fbfdffba4d475102a88a9dc5171c1c67c94676d",
+    "web/public/brand/icon-512.png": "dc8c7741beabadc188998ca9e76315ad41bcf67122b4dffb6f9d9c6e0f583ad9",
+    "web/public/brand/logo-original.jpg": "0d4a0e5ddba651bd78c839bd1af660bd3a0dd586e9496fec5ef1e8642851c9de",
+    "web/public/brand/logo.webp": "09301c5445b8a1016d2c57c9ab05e5feccaa2529d1262c8db3691161cb7a0987",
+    "web/src/main.tsx": "96b7bff0afd328a91384d295f5d570123228e14fb3ea51112cace96c6ee4e220",
+    "web/src/MT5Connection.tsx": "b25fd37ebf5a4dc39e7b1738b97539454d2e66514eeb88d545efa272dbc3893c",
+    "web/src/style.css": "4e193362b8b041158568e8e067e84371d40fd0fcc9558457b35d0648caff700e",
+    "web/tests/mt5.spec.ts": "eac04a89f9dcc9e1b7ef0f60f442f57dcb593b2953f85a2a3fe93f3e15e2bc0b",
+    "web/tests/product.spec.ts": "ab1dea882280a859deb0a254e33ca099b8380991d04c230a10c721fbc3d476b6"
+  }
+}

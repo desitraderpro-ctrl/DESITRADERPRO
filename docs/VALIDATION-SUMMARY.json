@@ -1,0 +1,39 @@
+{
+  "python": {
+    "passed": 185,
+    "basket_cases": 34,
+    "log": "PYTEST-RESULTS.txt"
+  },
+  "ruff": "PASSED",
+  "mypy": {
+    "status": "PASSED",
+    "source_files": 27
+  },
+  "frontend_build": "PASSED",
+  "playwright": {
+    "passed": 11,
+    "log": "BASKET-BROWSER-RECHECK.txt",
+    "initial_full_suite_failure": "Reused QA workspace already had a password; corrected with a fresh isolated QA data directory."
+  },
+  "packaged_self_check": {
+    "product": "DESITRADERPRO EA",
+    "frozen": true,
+    "qt_imports": true,
+    "spawned_worker": {
+      "ok": true,
+      "versions": {
+        "numpy": "2.5.4",
+        "MetaTrader5": "5.0.6231",
+        "websockets": "17.4"
+      },
+      "worker_failure_handled": true
+    },
+    "authenticated_websocket": true,
+    "ok": true
+  },
+  "compiled_source_match": true,
+  "broker_basket_acceptance": "PENDING",
+  "actual_running_app_inspected": true,
+  "basket_broker_orders_sent": 0,
+  "real_money_orders_sent": 0
+}

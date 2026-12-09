@@ -1,0 +1,32 @@
+import {test,expect} from './support/isolated';
+
+test('Gold unavailable state and persistent authenticated data controls',async({page},testInfo)=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+ const state=await(await page.request.get('/api/v1/auth/status')).json();
+ await page.request.post(state.setup_required?'/api/v1/auth/setup':'/api/v1/auth/login',{data:{password:'SIMULATED-UI-Test-Only-2026'}});
+ await page.request.patch('/api/marketdata/config',{data:{signals_enabled:false}});
+ await page.goto('/');
+ await page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name:'Order Flow',exact:true}).click();
+ await page.getByRole('tab',{name:'Gold / XAUUSD',exact:true}).click();
+ await expect(page.getByText('Connect XM and discover its Gold symbol in MT5 Connection.')).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Market data & feed health'})).toBeVisible();
+ await expect(page.getByText('Broker execution · SELECT_BROKER_ACCOUNT',{exact:true})).toBeVisible();
+ await page.getByText('Feed controls and data settings',{exact:true}).click();
+ const toggle=page.getByLabel('Potential signal generation',{exact:true});
+ await toggle.check();
+ await expect.poll(async()=>((await(await page.request.get('/api/marketdata/diagnostics')).json()).configuration.signals_enabled)).toBe(true);
+ await toggle.uncheck();
+ await page.getByRole('button',{name:'Edit source, storage and paper limits'}).click();
+ await page.getByLabel('Maximum quote age (ms)').fill('4500');
+ await page.getByRole('button',{name:'Save data settings',exact:true}).click();
+ await expect.poll(async()=>((await(await page.request.get('/api/marketdata/diagnostics')).json()).configuration.max_age_ms)).toBe(4500);
+ await page.getByText('Historical ticks, storage and diagnostics',{exact:true}).click();
+ await page.getByRole('button',{name:'Back up market data'}).click();
+ await expect(page.getByRole('status')).toContainText('SQLite backup saved');
+ await expect(page.getByRole('button',{name:'Retrieve broker ticks'})).toBeDisabled();
+ const paper=await(await page.request.get('/api/marketdata/paper')).json();expect(paper.broker_orders_sent).toBe(0);
+ await page.setViewportSize({width:390,height:844});
+ const size=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth}));expect(size.scroll).toBeLessThanOrEqual(size.width+2);
+ await page.screenshot({path:testInfo.outputPath('marketdata-ui-mobile.png'),fullPage:true});
+ expect(errors).toEqual([]);
+});

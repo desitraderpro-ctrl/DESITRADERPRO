@@ -1,0 +1,12 @@
+.performance-panel { display: grid; gap: 18px; }
+.performance-panel > section { display: grid; gap: 12px; padding-top: 14px; border-top: 1px solid #26364d; }
+.performance-panel .filter-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.performance-panel .filter-row .field { flex: 1 1 170px; }
+.performance-panel .field :is(select, input) { min-height: 44px; }
+.performance-panel .content-grid, .performance-panel .account-card { min-width: 0; }
+.performance-panel .account-card { overflow-wrap: anywhere; }
+.performance-panel .execution-facts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
+.performance-panel details > summary { cursor: pointer; padding: 8px 0; }
+.performance-panel table { width: 100%; }
+.performance-panel .performance-table { max-width: 100%; overflow-x: auto; }
+.performance-panel .performance-chart { height: 230px; min-width: 0; }

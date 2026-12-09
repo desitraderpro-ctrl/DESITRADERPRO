@@ -1,0 +1,130 @@
+[
+  {
+    "repository": "binance/binance-spot-api-docs",
+    "url": "https://github.com/binance/binance-spot-api-docs",
+    "role": "Official public trade, aggressor and depth synchronization protocol",
+    "license": "No repository license detected; protocol reference only, no repository code copied",
+    "reference_commit": "e5f8489162e79fa1da6d0ea3ded3ce810b3637a0",
+    "archived": false,
+    "usage": "Linked official public protocol specification; independent original connector implementation"
+  },
+  {
+    "repository": "fastapi/fastapi",
+    "url": "https://github.com/fastapi/fastapi",
+    "role": "Existing authenticated REST and WebSocket application",
+    "license": "MIT",
+    "reference_commit": "5758a9c8347d911444dca97a55b708cc4a8de4f8",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "encode/uvicorn",
+    "url": "https://github.com/Kludex/uvicorn",
+    "role": "Existing ASGI server",
+    "license": "BSD-3-Clause",
+    "reference_commit": "a99c1b76ee9caea67ff98e2ccc457bd372db193f",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "python-websockets/websockets",
+    "url": "https://github.com/python-websockets/websockets",
+    "role": "Public Binance asyncio client and local WebSocket transport",
+    "license": "BSD-3-Clause",
+    "reference_commit": "bc9d77b54e86e9fd634fb35bd95674896860acf3",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "pydantic/pydantic",
+    "url": "https://github.com/pydantic/pydantic",
+    "role": "Strict typed configuration and validation",
+    "license": "MIT",
+    "reference_commit": "560f0f96a37d6913afdfddb2de22030ef08e68c3",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "numpy/numpy",
+    "url": "https://github.com/numpy/numpy",
+    "role": "Existing numeric runtime and calculation verification",
+    "license": "BSD-3-Clause",
+    "reference_commit": "05cebbc66d5093d961bc9d8cacd673e131b9a266",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported",
+    "license_url": "https://raw.githubusercontent.com/numpy/numpy/05cebbc66d5093d961bc9d8cacd673e131b9a266/LICENSE.txt"
+  },
+  {
+    "repository": "pandas-dev/pandas",
+    "url": "https://github.com/pandas-dev/pandas",
+    "role": "Source-scoped historical exports and integrity checks",
+    "license": "BSD-3-Clause",
+    "reference_commit": "039a4f7a5207fcd41ab4699b49b4abf701e3bc26",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "apache/arrow",
+    "url": "https://github.com/apache/arrow",
+    "role": "Parquet history exports without artificial records",
+    "license": "Apache-2.0",
+    "reference_commit": "ab5b42237dfe14d683bc74ecbddf71109a0c6633",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "tradingview/lightweight-charts",
+    "url": "https://github.com/tradingview/lightweight-charts",
+    "role": "Interactive price, CVD and imbalance charts",
+    "license": "Apache-2.0",
+    "reference_commit": "aebdfc8f0d85b95e43467ae79516753158d60e61",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "facebook/react",
+    "url": "https://github.com/react/react",
+    "role": "Existing dashboard and eight chart component lifecycle",
+    "license": "MIT",
+    "reference_commit": "df6aa4ec76cff5b3adde531c6fe8c36099e0469b",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "vitejs/vite",
+    "url": "https://github.com/vitejs/vite",
+    "role": "Existing frontend production build",
+    "license": "MIT",
+    "reference_commit": "f898888222297aa56d6fc281c585d4d4e4d51f58",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "microsoft/TypeScript",
+    "url": "https://github.com/microsoft/TypeScript",
+    "role": "Existing chart data contracts and static checks",
+    "license": "Apache-2.0",
+    "reference_commit": "6bdcb54d23f41bc7098c1f3488ac599c75b852ca",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  },
+  {
+    "repository": "lucide-icons/lucide",
+    "url": "https://github.com/lucide-icons/lucide",
+    "role": "Existing accessible dashboard icons",
+    "license": "ISC; icon-origin notices retained",
+    "reference_commit": "55782beff3a0133df79c417eb68f96e8f19e2404",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported",
+    "license_url": "https://raw.githubusercontent.com/lucide-icons/lucide/55782beff3a0133df79c417eb68f96e8f19e2404/LICENSE"
+  },
+  {
+    "repository": "microsoft/playwright",
+    "url": "https://github.com/microsoft/playwright",
+    "role": "Chart interaction, source isolation and WebSocket browser tests",
+    "license": "Apache-2.0",
+    "reference_commit": "b4d016aadc5cbd2b898a284307975fe73e05483d",
+    "archived": false,
+    "usage": "Existing dependency, documented protocol reference, or source-scoped history export; no unrelated application code imported"
+  }
+]

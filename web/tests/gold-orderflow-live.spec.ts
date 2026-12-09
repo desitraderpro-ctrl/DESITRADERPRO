@@ -1,0 +1,60 @@
+import {test,expect} from './support/isolated';
+import fs from 'node:fs';
+
+const gold='exchange:binance:spot:paxgusdt';
+const query='?source_id='+encodeURIComponent(gold);
+test.use({ liveExchange: true });
+test.skip(process.env.DTP_LIVE_FEED_TESTS !== '1', 'Requires public exchange connectivity; run explicitly with DTP_LIVE_FEED_TESTS=1.');
+
+test('real gold reference fills all eight charts and stays isolated across source switches',async({page},testInfo)=>{
+ test.setTimeout(120000);
+ const errors:string[]=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const status=await (await page.request.get('/api/v1/auth/status')).json();
+ if(!status.authenticated)await page.request.post(status.setup_required?'/api/v1/auth/setup':'/api/v1/auth/login',{data:{password:'GoldTestData-Isolated-Only-2026'}});
+ await page.goto('/');
+ await page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name:'Order Flow',exact:true}).click();
+ await page.getByRole('tab',{name:'Gold / XAUUSD',exact:true}).click();
+ await page.getByRole('combobox',{name:'Data source',exact:true}).selectOption(gold);
+ await expect(page.getByRole('heading',{name:'Gold token exchange order flow · PAXGUSDT',exact:true})).toBeVisible();
+ await expect(page.getByRole('combobox',{name:'Instrument',exact:true})).toHaveValue('PAXGUSDT');
+ await expect(page.locator('.of-limit').filter({hasText:'PAXG is tokenized gold'})).toBeVisible();
+ let result:any;
+ await expect.poll(async()=>{result=await (await page.request.get('/api/orderflow/workspace/PAXGUSDT'+query)).json();return result.footprint?.trade_count||0;},{timeout:60000}).toBeGreaterThan(0);
+ await expect.poll(async()=>{result=await (await page.request.get('/api/orderflow/workspace/PAXGUSDT'+query)).json();return result.dom?.status;},{timeout:25000}).toBe('LIVE');
+ await expect(page.locator('canvas.of-ladder-canvas')).toHaveCount(5,{timeout:25000});
+ await expect(page.locator('.of-time-chart')).toHaveCount(3);
+ expect(result.quantity_unit).toBe('PAXG');
+ expect(result.source_id).toBe(gold);
+ expect(result.footprint.genuine_trade_side_volume).toBeTruthy();
+ expect(result.cvd.value).not.toBeNull();
+ expect(result.volume_profile.levels.length).toBeGreaterThan(0);
+ expect(result.heatmap.snapshots.length).toBeGreaterThan(0);
+ expect(result.imbalance.series.length).toBeGreaterThan(0);
+ await expect(page.locator('.of-provenance')).toContainText('PAXG');
+ await expect(page.locator('.of-panel').filter({has:page.getByRole('heading',{name:'Volume Profile',exact:true})})).not.toContainText('BTC volume');
+ for(const label of ['Advanced Footprint','Bid Ask Footprint','Volume Profile','Cumulative Delta','DOM Ladder','Liquidity Heatmap','Order Book Imbalance','Absorption Exhaustion']){
+  const button=page.getByRole('button',{name:'Zoom in '+label,exact:true});await button.scrollIntoViewIfNeeded();await button.click();
+ }
+ await page.getByLabel('Candle timeframe').selectOption('180');
+ await page.getByLabel('Depth per side').selectOption('50');
+ await page.getByLabel('Profile session').selectOption('weekly');
+ await page.getByRole('button',{name:'Pause view',exact:true}).click();
+ await expect(page.getByText('VIEW PAUSED',{exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Resume view',exact:true}).click();
+ await page.getByRole('tab',{name:'BTCUSD / BTCUSDT',exact:true}).click();
+ await expect(page.getByRole('combobox',{name:'Instrument',exact:true})).toHaveValue('BTCUSDT');
+ await expect(page.locator('.of-provenance')).toContainText('BTCUSDT');
+ await page.getByRole('tab',{name:'Gold / XAUUSD',exact:true}).click();
+ await page.getByRole('combobox',{name:'Data source',exact:true}).selectOption(gold);
+ await expect(page.locator('.of-provenance')).toContainText('PAXGUSDT');
+ await expect(page.locator('.of-provenance')).not.toContainText('BTCUSDT');
+ await expect(page.locator('canvas.of-ladder-canvas')).toHaveCount(5,{timeout:20000});
+ await page.screenshot({path:testInfo.outputPath('GOLD-ORDERFLOW-LIVE-WORKSPACE.png'),fullPage:true});
+ await page.setViewportSize({width:390,height:844});
+ const widths=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth}));
+ expect(widths.scroll).toBeLessThanOrEqual(widths.width+2);
+ await page.screenshot({path:testInfo.outputPath('GOLD-ORDERFLOW-MOBILE.png'),fullPage:true});
+ expect(errors).toEqual([]);
+ fs.writeFileSync(testInfo.outputPath('GOLD-BROWSER-ACCEPTANCE.json'),JSON.stringify({source_id:gold,instrument:'PAXGUSDT',quantity_unit:result.quantity_unit,trade_count:result.footprint.trade_count,dom_status:result.dom.status,footprint_bars:result.footprint.bars.length,profile_levels:result.volume_profile.levels.length,heatmap_snapshots:result.heatmap.snapshots.length,imbalance_samples:result.imbalance.series.length,browser_errors:errors,chart_count:8,ladder_chart_count:5,time_chart_count:3,controls:'Zoom on all eight charts, timeframe, depth, weekly profile, pause/resume, BTC/Gold source switching, mobile viewport',automatic_execution:result.automatic_execution,broker_accounts_in_test:0},null,2));
+});

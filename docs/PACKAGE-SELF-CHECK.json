@@ -1,0 +1,21 @@
+{
+  "product": "DESITRADERPRO EA",
+  "frozen": true,
+  "qt_imports": true,
+  "spawned_worker": {
+    "ok": true,
+    "versions": {
+      "numpy": "2.5.4",
+      "MetaTrader5": "5.0.6231",
+      "websockets": "17.4"
+    },
+    "worker_failure_handled": true
+  },
+  "authenticated_websocket": true,
+  "orderflow_imports_and_parquet_roundtrip": true,
+  "history_versions": {
+    "pandas": "3.1.1",
+    "pyarrow": "26.0.1"
+  },
+  "ok": true
+}

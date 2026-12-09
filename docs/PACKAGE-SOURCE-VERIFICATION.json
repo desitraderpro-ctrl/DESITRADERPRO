@@ -1,0 +1,308 @@
+{
+  "all_modules_match": true,
+  "exe_sha256": "cd5e0d8c7024d2b1757d6b5dd80d84eaf8e822821ce0d9a2080d8eafdc49ce59",
+  "python_modules_verified": 48,
+  "modules": [
+    {
+      "module": "desitraderpro",
+      "file": "desitraderpro/__init__.py",
+      "source_sha256": "c478d69ef2a58d55ccfafae7ed9bb7f6c66bd4bcce982ce1273c4cb2fbcd5177",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.app",
+      "file": "desitraderpro/app.py",
+      "source_sha256": "e085ce417f5072af0b17831cc4d6a0cb97bcb281a8fc74f39f0f41b5c5bb6b94",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket",
+      "file": "desitraderpro/basket/__init__.py",
+      "source_sha256": "efe34a0290c09d89af60d6e1e3206e0c22fbd6afd425cb0dab043b4540a620de",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.analysis",
+      "file": "desitraderpro/basket/analysis.py",
+      "source_sha256": "b765d4bb614de3df9a60017662ec4a8f1453f6059c52b58306d7a4019b0b0195",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.backtest",
+      "file": "desitraderpro/basket/backtest.py",
+      "source_sha256": "ec3cf68d7b50de369e63ebd7ccd0b452753757b05d90f4fee5efd515f163ce2c",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.config",
+      "file": "desitraderpro/basket/config.py",
+      "source_sha256": "854f01810aa55473ba99af8eef778af29b3be24293a0cd865244241fb4c0c0fd",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.exit",
+      "file": "desitraderpro/basket/exit.py",
+      "source_sha256": "13b63297753a25c4f0543bf3e2b27e99649293590eec6e96cdc35e39b848e30a",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.planning",
+      "file": "desitraderpro/basket/planning.py",
+      "source_sha256": "101da1658a6dfde337841ea186be71c5fa5da818da9e2bb833377400d419361b",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.profit",
+      "file": "desitraderpro/basket/profit.py",
+      "source_sha256": "1f72d2979e51e8e554eab4af247a54b79085cbbec723440d880c9b2515dfa8c3",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.recovery",
+      "file": "desitraderpro/basket/recovery.py",
+      "source_sha256": "3c14bb70430e8a64111a051cdb62b9c91e312a516d0b23a0e14bd13399179b9b",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.risk",
+      "file": "desitraderpro/basket/risk.py",
+      "source_sha256": "ec4657d5ce1a9ce5e7c50652ea84034c4c6d2e38995370b301a1fd7d98caac8f",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.service",
+      "file": "desitraderpro/basket/service.py",
+      "source_sha256": "fb5f26e1cf86d16c055aa2afb854ae05db0af6b7d8358070344e978d2fe5a770",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.basket.store",
+      "file": "desitraderpro/basket/store.py",
+      "source_sha256": "0f2469cbe0dadeb02d4fff406200b5b663251c9c3fc1a279f06ca50b62301d2b",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.bridge",
+      "file": "desitraderpro/bridge.py",
+      "source_sha256": "0278335d165abae4e9beb53f478b4cff1e389a6f336b28bde70068d6be56adb2",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.db",
+      "file": "desitraderpro/db.py",
+      "source_sha256": "9ded079f0c48ed9ce96bd118e8c68c98bac6adeaee24b5f436abb0b03f73cd8f",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.desktop",
+      "file": "desitraderpro/desktop.py",
+      "source_sha256": "c3b397dca99bf42d2133ec498f4c53b7aeff17143ceac0621f5f588c19a5fac9",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.diagnostics",
+      "file": "desitraderpro/diagnostics.py",
+      "source_sha256": "de3f9d8b5dc83527fe1ab8cb24b6a52a517f4c74e8c122ae9d4586c725bb0aea",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.execution_store",
+      "file": "desitraderpro/execution_store.py",
+      "source_sha256": "bc87cbe8476c6a53ac768243b298abc96eee351732a30188e977856dcc13e9f6",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.market",
+      "file": "desitraderpro/market.py",
+      "source_sha256": "5a72ed14a7515dde8fe37f170d5f4cab51ebcacb4c01b4526508b01318cadb68",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.marketdata",
+      "file": "desitraderpro/marketdata/__init__.py",
+      "source_sha256": "b8be599befeea04b1b702754b286147c412d27e5691de87332d080e83a3b6343",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.marketdata.analytics",
+      "file": "desitraderpro/marketdata/analytics.py",
+      "source_sha256": "60c819413d94155a691e92ca13b2fe82b56d874f7009cb61f62f3236d3a19652",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.marketdata.normalization",
+      "file": "desitraderpro/marketdata/normalization.py",
+      "source_sha256": "b13942d4f3dd7e6b537b2dedd4595c54904a94ba2013f84f70a4031cafd6b13e",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.marketdata.providers",
+      "file": "desitraderpro/marketdata/providers.py",
+      "source_sha256": "29a1810a785d656c0d9627ef453c95fb0fcc889a9b8ecbe1e4dd1174f7ca6306",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.marketdata.routes",
+      "file": "desitraderpro/marketdata/routes.py",
+      "source_sha256": "88596b332e79176abc96fbd31c63176f9fa07fd0493814b08370c8c8618ece5a",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.marketdata.service",
+      "file": "desitraderpro/marketdata/service.py",
+      "source_sha256": "e3794427c2e16edccfc19f3f8aae6781021c6dbc2f31db2d6b9c1422431e80e7",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.marketdata.storage",
+      "file": "desitraderpro/marketdata/storage.py",
+      "source_sha256": "cec29dfb516c93ae2c9ee036a959241c8a9f5d2923f881316b675199ce815c2c",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure",
+      "file": "desitraderpro/microstructure/__init__.py",
+      "source_sha256": "85cc935b93138ed4d8ec4d8f0ec31a39142070b5faf2c4ec72330f07a299ef0a",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure.config",
+      "file": "desitraderpro/microstructure/config.py",
+      "source_sha256": "b3751fef16ce424c9fd91504095e9d368af895e4da462c1f2910faaf9f2165e1",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure.filter",
+      "file": "desitraderpro/microstructure/filter.py",
+      "source_sha256": "09fb53c947e6293e87482d5bf65b6be8605b4cc5568d879184050e2a40e76ea1",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure.flow",
+      "file": "desitraderpro/microstructure/flow.py",
+      "source_sha256": "c95681bad55c9f814a1c82841065b30956b668c16a4abc48147b423d74e17fd3",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure.gate",
+      "file": "desitraderpro/microstructure/gate.py",
+      "source_sha256": "fe90f642bc3f23d9fe05ec2a0e9e6e05abf79e48b307639dca6020c1341b17ad",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure.identity",
+      "file": "desitraderpro/microstructure/identity.py",
+      "source_sha256": "da0691bf24863efc75a6a9ae6f36e70007e03fd193da789f7cf67ae347fb5d40",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure.profile",
+      "file": "desitraderpro/microstructure/profile.py",
+      "source_sha256": "b4bea4e3c70549d1e57ffa86a5460250c2e92aa25c333e53cc156c225cd40f83",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure.runtime",
+      "file": "desitraderpro/microstructure/runtime.py",
+      "source_sha256": "9dabe46df04b40ca0fa7ac1a848cee8e92fefbcac1267a77c8debb0eea9adbc6",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure.storage",
+      "file": "desitraderpro/microstructure/storage.py",
+      "source_sha256": "4c63b94934616982c112bf1130586fea983edebd04f66275b55e053f02696996",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.microstructure.vwap",
+      "file": "desitraderpro/microstructure/vwap.py",
+      "source_sha256": "80c7f52de9f7401445e6f62c9d2e10ece6f194792374dd05d5e535e95b4ca55d",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.models",
+      "file": "desitraderpro/models.py",
+      "source_sha256": "0a9ca9f04f836d8120ba100402605801049a9e2ddf8eff7357757518b3acbf9a",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.mt5_connector",
+      "file": "desitraderpro/mt5_connector.py",
+      "source_sha256": "f6f29624ace3aa878b0489db3cd50f96995b3173034c4017bfb66939b62bc89c",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.mt5_execution",
+      "file": "desitraderpro/mt5_execution.py",
+      "source_sha256": "dfe33d6d3122c85332b2c4c2a675d1284dc3e5bf9d8f9c29e62cd68882596522",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.orderflow",
+      "file": "desitraderpro/orderflow/__init__.py",
+      "source_sha256": "7cc523ec4f10fa479205f18bc2e701d192899246b150897053370a1f35e8387f",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.orderflow.binance",
+      "file": "desitraderpro/orderflow/binance.py",
+      "source_sha256": "c672359d9afbbb9b0a3b194bad610440691fcca7a360ba0c473a5869ee6d9eae",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.orderflow.provenance",
+      "file": "desitraderpro/orderflow/provenance.py",
+      "source_sha256": "0e8b65589d2fd4d6cae8a10ce4c1f0fddf191ff297b54104df35a70faa0d48ab",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.orderflow.routes",
+      "file": "desitraderpro/orderflow/routes.py",
+      "source_sha256": "bf57bacefe43c4afab332a54ad11c3cc82f35cb7ccc2e82affd7a939f0be42a2",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.orderflow.service",
+      "file": "desitraderpro/orderflow/service.py",
+      "source_sha256": "8d03d692882553ad4ac478b59242683dde8e59b572a3b5e652db25801a12d72a",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.risk",
+      "file": "desitraderpro/risk.py",
+      "source_sha256": "3a6b9096c352d33605fa88059fe5f2078531c75545fdd3a9fe057436189ac666",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.security",
+      "file": "desitraderpro/security.py",
+      "source_sha256": "be0836ba81856788bd828e9381a165d805a287a01d175862eca09200494dae61",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.strategy",
+      "file": "desitraderpro/strategy.py",
+      "source_sha256": "3ff0e1fd288acb17d6036d868b72d3ad6014b8311f1a0995f0bb7468e16c22f5",
+      "compiled_code_match": true
+    },
+    {
+      "module": "desitraderpro.worker",
+      "file": "desitraderpro/worker.py",
+      "source_sha256": "a8bb376f1e598e06ec4fabf4a85bb1b9c1c83508ec8d3a6dccc4f75e6ea5c853",
+      "compiled_code_match": true
+    }
+  ],
+  "native_files": [
+    {
+      "file": "DESITRADERPROEA.ex5",
+      "sha256": "919d5348d956110a2ed0833d7bf82a5639fc5051e3f6201f38f56b287d47dd0d",
+      "packaged_match": true
+    },
+    {
+      "file": "DESITRADERPROEA.mq5",
+      "sha256": "32d708ebbedae3240f6869138388078b63c46323d850194f1afbc493a87be3e6",
+      "packaged_match": true
+    }
+  ],
+  "method": "Compare code recursively ignoring only source filenames; compare native hashes. No package files were overwritten during verification."
+}

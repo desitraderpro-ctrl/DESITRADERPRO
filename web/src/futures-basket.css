@@ -1,0 +1,55 @@
+.futures-symbol-panel { min-width: 0; }
+.futures-symbol-panel .table-wrap { max-width: 100%; overflow-x: auto; }
+.futures-symbol-panel .table-wrap + .table-wrap { margin-top: 16px; }
+.futures-symbol-panel code { white-space: nowrap; }
+
+.futures-basket-panel .futures-choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+
+.futures-basket-panel .futures-choice input[type="checkbox"] {
+  width: 18px;
+  min-height: 18px;
+  height: 18px;
+  padding: 0;
+  flex: 0 0 18px;
+  margin: 0;
+  accent-color: var(--gold);
+}
+
+.futures-basket-panel .futures-contracts {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 20px;
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.futures-basket-panel .futures-switch-state::after { content: "Off"; }
+.futures-basket-panel input:checked ~ .futures-switch-state::after { content: "On"; }
+.futures-basket-panel .futures-switch-state { color: var(--muted); }
+.futures-basket-panel .futures-preflight { padding-inline: 0; }
+.futures-basket-panel fieldset { min-width: 0; }
+.futures-basket-panel .futures-order-controls { grid-column: 1 / -1; }
+.futures-order-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 12px; }
+
+@media (max-width: 600px) {
+  .futures-basket-panel .form-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.binance-execution-section > .panel-head { margin-bottom: 12px; }
+.binance-execution-section .binance-balance-value { font-size: clamp(26px, 4vw, 42px); overflow-wrap: anywhere; }
+.binance-execution-section .balance-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.binance-execution-section .balance-stats strong { overflow-wrap: anywhere; }
+.binance-execution-section .binance-bot-switch { min-height: 44px; }
+.binance-execution-actions .bot-control { margin: 0; padding: 0 10px 0 12px; min-height: 44px; gap: 12px; }
+.binance-execution-actions > button { min-height: 44px; }
+@media (max-width: 450px) {
+  .binance-execution-section .balance-stats > div:not(:first-child) { padding-left: 8px; }
+  .binance-execution-section .balance-stats strong { font-size: 13px; }
+}
+

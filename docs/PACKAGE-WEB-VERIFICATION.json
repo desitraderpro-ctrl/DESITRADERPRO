@@ -1,0 +1,70 @@
+{
+  "all_files_match_final_build": true,
+  "files": [
+    {
+      "file": "assets/index-n8GiMXhH.css",
+      "sha256": "2f1ec593e75f551fb15e14b5c2c3124f35be1f5d0ffc5f0cd737a034dbd2dc5c",
+      "packaged_match": true
+    },
+    {
+      "file": "assets/index-YXUB-juN.js",
+      "sha256": "07d9527b04a2eab776dbba8d71755f4fdddb65f86cf59d1cc8b5025def26a149",
+      "packaged_match": true
+    },
+    {
+      "file": "assets/OrderFlowWorkspace-D9VswmKF.js",
+      "sha256": "1d9acefc69a0af5a8822f231ff0bfd9d9f14ddc8933d227dec828121c61fa8d4",
+      "packaged_match": true
+    },
+    {
+      "file": "assets/OrderFlowWorkspace-JQ1sOYNi.css",
+      "sha256": "ff21cf60c73f29884b2f6a6f502ecf07821099fa4f983fc2bdbc109815ed366a",
+      "packaged_match": true
+    },
+    {
+      "file": "brand/app.ico",
+      "sha256": "aedb6c4dbad52d0a7f2f96ce594b02e9b8d42f050d01a13ec71c3d6636563a1e",
+      "packaged_match": true
+    },
+    {
+      "file": "brand/icon-192.png",
+      "sha256": "b8fb854adeb6a349c6b794c18fbfdffba4d475102a88a9dc5171c1c67c94676d",
+      "packaged_match": true
+    },
+    {
+      "file": "brand/icon-512.png",
+      "sha256": "dc8c7741beabadc188998ca9e76315ad41bcf67122b4dffb6f9d9c6e0f583ad9",
+      "packaged_match": true
+    },
+    {
+      "file": "brand/logo-original.jpg",
+      "sha256": "0d4a0e5ddba651bd78c839bd1af660bd3a0dd586e9496fec5ef1e8642851c9de",
+      "packaged_match": true
+    },
+    {
+      "file": "brand/logo.webp",
+      "sha256": "09301c5445b8a1016d2c57c9ab05e5feccaa2529d1262c8db3691161cb7a0987",
+      "packaged_match": true
+    },
+    {
+      "file": "index.html",
+      "sha256": "4c1220e91de1a1162fb286b4ed0a1b33d334fe9813c64a0a14ca2628bcc72af1",
+      "packaged_match": true
+    },
+    {
+      "file": "manifest.webmanifest",
+      "sha256": "3c837ee91f75d75f637737fa28f258774dbd48301a839670632654ada7983648",
+      "packaged_match": true
+    },
+    {
+      "file": "offline.html",
+      "sha256": "cacf53ed21e098d15ecf097ae6b9ded73586dfcb55dbb79d386571834e022b89",
+      "packaged_match": true
+    },
+    {
+      "file": "sw.js",
+      "sha256": "884932e99b30475a92b8269683bb85c2ae1a7520a724cd9fd191d4797e44e2f2",
+      "packaged_match": true
+    }
+  ]
+}

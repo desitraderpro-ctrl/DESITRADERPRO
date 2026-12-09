@@ -1,0 +1,376 @@
+{
+  "strategy_smc": [
+    {
+      "key": "strategy_smc:1",
+      "label": "BOS Detection Agent"
+    },
+    {
+      "key": "strategy_smc:2",
+      "label": "CHoCH Detection Agent"
+    },
+    {
+      "key": "strategy_smc:3",
+      "label": "Order Block Recognition Agent"
+    },
+    {
+      "key": "strategy_smc:4",
+      "label": "Fair Value Gap Recognition Agent"
+    },
+    {
+      "key": "strategy_smc:5",
+      "label": "Liquidity Pool Recognition Agent"
+    },
+    {
+      "key": "strategy_smc:6",
+      "label": "Premium and Discount Agent"
+    },
+    {
+      "key": "strategy_smc:7",
+      "label": "Displacement Detection Agent"
+    },
+    {
+      "key": "strategy_smc:8",
+      "label": "Swing Structure Agent"
+    },
+    {
+      "key": "strategy_smc:9",
+      "label": "Market Structure Shift Agent"
+    },
+    {
+      "key": "strategy_smc:10",
+      "label": "Price Rejection Agent"
+    }
+  ],
+  "strategy_liquidity_sweep": [
+    {
+      "key": "strategy_liquidity_sweep:1",
+      "label": "Buy-Side Liquidity Agent"
+    },
+    {
+      "key": "strategy_liquidity_sweep:2",
+      "label": "Sell-Side Liquidity Agent"
+    },
+    {
+      "key": "strategy_liquidity_sweep:3",
+      "label": "Equal High Detection Agent"
+    },
+    {
+      "key": "strategy_liquidity_sweep:4",
+      "label": "Equal Low Detection Agent"
+    },
+    {
+      "key": "strategy_liquidity_sweep:5",
+      "label": "Liquidity Sweep Agent"
+    },
+    {
+      "key": "strategy_liquidity_sweep:6",
+      "label": "Stop-Hunt Pattern Agent"
+    },
+    {
+      "key": "strategy_liquidity_sweep:7",
+      "label": "False Breakout Agent"
+    },
+    {
+      "key": "strategy_liquidity_sweep:8",
+      "label": "Rejection Candle Agent"
+    },
+    {
+      "key": "strategy_liquidity_sweep:9",
+      "label": "Liquidity Reversal Agent"
+    },
+    {
+      "key": "strategy_liquidity_sweep:10",
+      "label": "Previous High/Low Agent"
+    }
+  ],
+  "strategy_ema_momentum": [
+    {
+      "key": "strategy_ema_momentum:1",
+      "label": "EMA 9 Agent"
+    },
+    {
+      "key": "strategy_ema_momentum:2",
+      "label": "EMA 21 Agent"
+    },
+    {
+      "key": "strategy_ema_momentum:3",
+      "label": "EMA 50 Agent"
+    },
+    {
+      "key": "strategy_ema_momentum:4",
+      "label": "EMA Alignment Agent"
+    },
+    {
+      "key": "strategy_ema_momentum:5",
+      "label": "EMA Crossover Agent"
+    },
+    {
+      "key": "strategy_ema_momentum:6",
+      "label": "Trend Continuation Agent"
+    },
+    {
+      "key": "strategy_ema_momentum:7",
+      "label": "Pullback Entry Agent"
+    },
+    {
+      "key": "strategy_ema_momentum:8",
+      "label": "Momentum Strength Agent"
+    },
+    {
+      "key": "strategy_ema_momentum:9",
+      "label": "Momentum Exhaustion Agent"
+    }
+  ],
+  "strategy_vwap_ema": [
+    {
+      "key": "strategy_vwap_ema:1",
+      "label": "VWAP Calculation Agent"
+    },
+    {
+      "key": "strategy_vwap_ema:2",
+      "label": "VWAP Position Agent"
+    },
+    {
+      "key": "strategy_vwap_ema:3",
+      "label": "VWAP Slope Agent"
+    },
+    {
+      "key": "strategy_vwap_ema:4",
+      "label": "VWAP Rejection Agent"
+    },
+    {
+      "key": "strategy_vwap_ema:5",
+      "label": "VWAP Breakout Agent"
+    },
+    {
+      "key": "strategy_vwap_ema:6",
+      "label": "EMA Confluence Agent"
+    },
+    {
+      "key": "strategy_vwap_ema:7",
+      "label": "VWAP Pullback Agent"
+    },
+    {
+      "key": "strategy_vwap_ema:8",
+      "label": "Trend Continuation Agent"
+    }
+  ],
+  "strategy_rsi_bollinger": [
+    {
+      "key": "strategy_rsi_bollinger:1",
+      "label": "RSI Calculation Agent"
+    },
+    {
+      "key": "strategy_rsi_bollinger:2",
+      "label": "RSI Overbought Agent"
+    },
+    {
+      "key": "strategy_rsi_bollinger:3",
+      "label": "RSI Oversold Agent"
+    },
+    {
+      "key": "strategy_rsi_bollinger:4",
+      "label": "RSI Divergence Agent"
+    },
+    {
+      "key": "strategy_rsi_bollinger:5",
+      "label": "Bollinger Band Agent"
+    },
+    {
+      "key": "strategy_rsi_bollinger:6",
+      "label": "Bollinger Expansion Agent"
+    },
+    {
+      "key": "strategy_rsi_bollinger:7",
+      "label": "Bollinger Squeeze Agent"
+    },
+    {
+      "key": "strategy_rsi_bollinger:8",
+      "label": "Mean Reversion Agent"
+    },
+    {
+      "key": "strategy_rsi_bollinger:9",
+      "label": "Momentum Exhaustion Agent"
+    }
+  ],
+  "strategy_breakout_momentum": [
+    {
+      "key": "strategy_breakout_momentum:1",
+      "label": "Resistance Breakout Agent"
+    },
+    {
+      "key": "strategy_breakout_momentum:2",
+      "label": "Support Breakdown Agent"
+    },
+    {
+      "key": "strategy_breakout_momentum:3",
+      "label": "Range Breakout Agent"
+    },
+    {
+      "key": "strategy_breakout_momentum:4",
+      "label": "Candle Momentum Agent"
+    },
+    {
+      "key": "strategy_breakout_momentum:5",
+      "label": "Breakout Retest Agent"
+    },
+    {
+      "key": "strategy_breakout_momentum:6",
+      "label": "False Breakout Agent"
+    },
+    {
+      "key": "strategy_breakout_momentum:7",
+      "label": "Volatility Expansion Agent"
+    },
+    {
+      "key": "strategy_breakout_momentum:8",
+      "label": "Momentum Continuation Agent"
+    },
+    {
+      "key": "strategy_breakout_momentum:9",
+      "label": "Price Acceleration Agent"
+    },
+    {
+      "key": "strategy_breakout_momentum:10",
+      "label": "ATR Expansion Agent"
+    }
+  ],
+  "strategy_asian_london": [
+    {
+      "key": "strategy_asian_london:1",
+      "label": "Asian Session High Agent"
+    },
+    {
+      "key": "strategy_asian_london:2",
+      "label": "Asian Session Low Agent"
+    },
+    {
+      "key": "strategy_asian_london:3",
+      "label": "London Opening Agent"
+    },
+    {
+      "key": "strategy_asian_london:4",
+      "label": "Session Breakout Agent"
+    },
+    {
+      "key": "strategy_asian_london:5",
+      "label": "Session Liquidity Sweep Agent"
+    },
+    {
+      "key": "strategy_asian_london:6",
+      "label": "Session Reversal Agent"
+    },
+    {
+      "key": "strategy_asian_london:7",
+      "label": "Session Momentum Agent"
+    },
+    {
+      "key": "strategy_asian_london:8",
+      "label": "London Range Agent"
+    },
+    {
+      "key": "strategy_asian_london:9",
+      "label": "New York Opening Agent"
+    }
+  ],
+  "strategy_fibonacci_fvg": [
+    {
+      "key": "strategy_fibonacci_fvg:1",
+      "label": "Auction Value Area Agent"
+    },
+    {
+      "key": "strategy_fibonacci_fvg:2",
+      "label": "Market Profile Reference Agent"
+    },
+    {
+      "key": "strategy_fibonacci_fvg:3",
+      "label": "TPO Observation Agent"
+    },
+    {
+      "key": "strategy_fibonacci_fvg:4",
+      "label": "Footprint Observation Agent"
+    },
+    {
+      "key": "strategy_fibonacci_fvg:5",
+      "label": "Fibonacci Retracement Agent"
+    },
+    {
+      "key": "strategy_fibonacci_fvg:6",
+      "label": "Fibonacci 50% Agent"
+    },
+    {
+      "key": "strategy_fibonacci_fvg:7",
+      "label": "Fibonacci 61.8% Agent"
+    },
+    {
+      "key": "strategy_fibonacci_fvg:8",
+      "label": "Fibonacci 78.6% Agent"
+    },
+    {
+      "key": "strategy_fibonacci_fvg:9",
+      "label": "Auction Imbalance Agent"
+    },
+    {
+      "key": "strategy_fibonacci_fvg:10",
+      "label": "Auction Acceptance and Rejection Agent"
+    }
+  ],
+  "strategy_ai_adaptive": [
+    {
+      "key": "strategy_ai_adaptive:1",
+      "label": "Visual Chart Intelligence Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:2",
+      "label": "Multi-Timeframe Analysis Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:3",
+      "label": "Market Regime Detection Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:4",
+      "label": "Bullish Probability Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:5",
+      "label": "Bearish Probability Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:6",
+      "label": "Strategy Agreement Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:7",
+      "label": "Conflicting Evidence Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:8",
+      "label": "Signal Confidence Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:9",
+      "label": "Entry Optimization Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:10",
+      "label": "Stop Loss Optimization Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:11",
+      "label": "Take Profit Optimization Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:12",
+      "label": "Adaptive Strategy Selection Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:13",
+      "label": "Signal Lifecycle Agent"
+    },
+    {
+      "key": "strategy_ai_adaptive:14",
+      "label": "Final AI Decision Agent"
+    }
+  ]
+}

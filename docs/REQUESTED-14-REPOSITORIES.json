@@ -1,0 +1,128 @@
+[
+  {
+    "name": "gstack",
+    "github": "https://github.com/garrytan/gstack",
+    "reference_file": "%USERPROFILE%\\.codex\\skills\\gstack\\review\\checklist.md",
+    "reference_sha256": "a32963ef38d9d3613c58c805e8517cd2e593c63769b30dd7d40e2592fa48fc78",
+    "use": "SQL/race-condition, async I/O, complete-control and distribution review. Existing authorization kept; paper decisions use a lock and unique key.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "agency-agents",
+    "github": "https://github.com/msitarzewski/agency-agents",
+    "reference_file": "%USERPROFILE%\\.codex\\agents\\reality-checker.toml",
+    "reference_sha256": "0eef38abe35b62ce9e82d1ab70f2e95ce810bbb1a3e184939ccd5889cdfde292",
+    "use": "Evidence-based acceptance: report actual quote timestamps, real received depth, passing tests and unmet live-Gold acceptance separately. Three coordinated child agents completed native, market-data and risk/QA repairs in the preceding continuation; this continuation integrates their work. These repositories remain development references, not 14 running services.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "paperclip",
+    "github": "https://github.com/paperclipai/paperclip",
+    "reference_file": "%USERPROFILE%\\Documents\\Codex\\product-toolkit\\repos\\paperclip\\server\\src\\services\\issues.ts",
+    "reference_sha256": "e476dd760b7bc4d6f25b2e14f81a160719168090edab24dc1751483f1bea69bb",
+    "use": "Reference for explicit running/completed/failed/cancelled job states and single-job ownership; historical requests expose their states.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "TradingAgents",
+    "github": "https://github.com/TauricResearch/TradingAgents",
+    "reference_file": "%USERPROFILE%\\Documents\\Codex\\product-toolkit\\repos\\TradingAgents\\tradingagents\\default_config.py",
+    "reference_sha256": "28c3e06217f34c04b3f2613046fee844a1995236c47bd48f0771cfa27c1c4e28",
+    "use": "Reference for validated configuration and bounded research/risk settings. AI research outputs have no market-price or broker-execution authority.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "OpenBB",
+    "github": "https://github.com/openbq-org/OpenBB",
+    "reference_file": "%USERPROFILE%\\Documents\\Codex\\product-toolkit\\repos\\OpenBB\\openbb_platform\\core\\openbb_core\\provider\\abstract\\provider.py",
+    "reference_sha256": "4a5e6393540f75bcd1621c1d0c6feb2a3f768ef225ef779ef9c1327e212a1d11",
+    "use": "Reference for provider identity, capabilities and source-specific adapters. The actual real-time Gold provider is MT5; OpenBB is not represented as a live tick source.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "browser-use",
+    "github": "https://github.com/browser-use/browser-use",
+    "reference_file": "D:\\Codex\\product-toolkit\\repos\\browser-use\\browser_use\\browser\\browser.py",
+    "reference_sha256": "20c7fa534c4c8b107c091316abe36fc3a11abf3435c3d33f79781e7276699a83",
+    "use": "Reference for isolated local browser lifecycle and cleanup. Browser acceptance uses the existing Playwright harness on an isolated local test host.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "agentmemory",
+    "github": "https://github.com/rohitg00/agentmemory",
+    "reference_file": "D:\\Codex\\product-toolkit\\repos\\agentmemory\\INSTALL_FOR_AGENTS.md",
+    "reference_sha256": "3c8554339d516604a64c412fbd820cc2742cdfc9da10ae8b9abf5eb60f6818ec",
+    "use": "Reference for persistent scoped state and restart boundaries. Application configuration and source-specific raw observations persist in SQLite; no chat capture or memory daemon enabled.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "scientific-agent-skills",
+    "github": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "reference_file": "D:\\Codex\\product-toolkit\\repos\\scientific-agent-skills\\skills\\statistical-analysis\\SKILL.md",
+    "reference_sha256": "c5db9b7dd0735ef56354cecc3f23469bdac7395e9416497ed767ce5643a6fdc8",
+    "use": "Applied measurement/assumption discipline: quote counts are estimates, signal scores are not probabilities, observed p95 is not a capacity claim.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "diagram-design",
+    "github": "https://github.com/cathrynlavery/diagram-design",
+    "reference_file": "%USERPROFILE%\\.codex\\skills\\diagram-design\\SKILL.md",
+    "reference_sha256": "673aa27d72e3c135afead0372faba21f15392bf057316eb37214f87825d7580d",
+    "use": "Applied its document-selection guidance: use a concise architecture table for component responsibilities and boundaries. No new diagram or global style changes.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "Anthropic-Cybersecurity-Skills",
+    "github": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+    "reference_file": "D:\\Codex\\product-toolkit\\repos\\cybersecurity-skills\\skills\\testing-websocket-api-security\\SKILL.md",
+    "reference_sha256": "a2a8c1afc6f26f8f1c4d9cb3adf07e8fae492fd5eccbc3000f38856876ea72c3",
+    "use": "Authentication, message validation and leakage review reference, applied to local application tests only; no third-party security scan.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "awesome-harness-engineering",
+    "github": "https://github.com/ai-boost/awesome-harness-engineering",
+    "reference_file": "D:\\Codex\\product-toolkit\\repos\\awesome-harness-engineering\\README.md",
+    "reference_sha256": "aa8fb263b2b945410902c6a1f89259d72bfea458fc48fec1d36b70f8bbdf7002",
+    "use": "Applied separate tool authority, explicit failure states, test-vs-live isolation and evidence-bearing evaluation; no LLM produces prices.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "OpenViking",
+    "github": "https://github.com/volcengine/OpenViking",
+    "reference_file": "D:\\Codex\\product-toolkit\\repos\\OpenViking\\README.md",
+    "reference_sha256": "23dc750b9f5c6f38ba444d8ad3f9b34a8247db61e5453d471f3811a6ba87e433",
+    "use": "Reference for inspectable source-organized storage. Raw and derived records remain separately queryable. Its server/models are not integrated or started.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "ui-ux-pro-max-skill",
+    "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "reference_file": "%USERPROFILE%\\.codex\\skills\\ui-ux-pro-max\\SKILL.md",
+    "reference_sha256": "caf446998a77764642395415b9dc7fb0f11bd35f3006527e70e842909cda61eb",
+    "use": "Used the installed React effects search and UI guidance for polling cleanup, controls, feedback, labels, responsive layout and visual inspection.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  },
+  {
+    "name": "design-resources-for-developers",
+    "github": "https://github.com/bradtraversy/design-resources-for-developers",
+    "reference_file": "%USERPROFILE%\\.codex\\skills\\design-resources-for-developers\\references\\catalog.md",
+    "reference_sha256": "72457279e996fe946aeef21d83151529d65de2f1a7602de97fea511cf5eee1d4",
+    "use": "Used chart/icon resource guidance while retaining React, TradingView Lightweight Charts and Lucide already used by this dashboard.",
+    "usage_type": "DEVELOPMENT_REFERENCE",
+    "bundled_as_runtime_dependency": false
+  }
+]
